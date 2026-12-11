@@ -206,7 +206,7 @@ public class HammerItem extends Item {
             if (!player.isCreative()) {
                 boolean correctToolForDrops = player.hasCorrectToolForDrops(targetState);
                 if (correctToolForDrops) {
-                    targetState.spawnAfterBreak((ServerLevel) level, pos, hammerStack, true);
+                    targetState.spawnAfterBreak((ServerLevel) level, pos, hammerStack, true, player);
                     List<ItemStack> drops = Block.getDrops(targetState, (ServerLevel) level, pos, level.getBlockEntity(pos), livingEntity, hammerStack);
                     List<ItemEntity> dropEntities = drops.stream().map(e -> new ItemEntity(level, pos.getX(), pos.getY(), pos.getZ(), e))
                             .collect(Collectors.toList()); // Ensure it's a mutable list

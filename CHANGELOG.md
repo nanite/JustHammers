@@ -1,5 +1,8 @@
 # Just Hammers Changelog
 
+## [26.4.0.1]
+* Ported to Minecraft 26.4
+
 ## [26.3.0.1]
 
 ### Changed
